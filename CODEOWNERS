@@ -1,0 +1,19 @@
+# Security policy and review tooling.
+/CODEOWNERS @HenrikJannsen @alvasw
+/.github/ @HenrikJannsen @alvasw
+/SECURITY.md @HenrikJannsen @alvasw
+
+# Tor control, onion services, bridges, the sandbox and the SOCKS library.
+/tor/ @HenrikJannsen @alvasw
+/tor-common/ @HenrikJannsen @alvasw
+/jsocks/ @HenrikJannsen @alvasw
+
+# Build inputs, the Tor binary, dependency constraints and the test network.
+*.gradle.kts @HenrikJannsen @alvasw
+gradle.properties @HenrikJannsen @alvasw
+/gradlew* @HenrikJannsen @alvasw
+/gradle/ @HenrikJannsen @alvasw
+/build-logic/ @HenrikJannsen @alvasw
+/tor-platform/ @HenrikJannsen @alvasw
+/tor-local-network/ @HenrikJannsen @alvasw
+/.gitattributes @HenrikJannsen @alvasw
