@@ -19,13 +19,13 @@ Refresh the metadata before regenerating this report:
 
 | Metric | Count |
 | --- | ---: |
-| Resolved external modules | 75 |
-| Modules with PGP-signed artifacts only | 73 |
+| Resolved external modules | 76 |
+| Modules with PGP-signed artifacts only | 74 |
 | Modules using checksum-only artifacts only | 2 |
 | Modules with mixed signed/checksum-only artifacts | 0 |
 | Modules missing verification metadata | 0 |
-| Verified artifacts | 79 |
-| PGP-signed artifacts | 73 |
+| Verified artifacts | 80 |
+| PGP-signed artifacts | 74 |
 | Checksum-only artifacts | 6 |
 | Resolved executable artifacts missing explicit metadata | 0 |
 | Stale executable metadata entries for unresolved versions | 0 |
@@ -62,9 +62,9 @@ Gradle also verifies parent POMs, imported BOMs and artifacts of other platforms
 | `com.google.code.findbugs:jsr305:3.0.2` | direct | PGP signed | 1 signed / 0 checksum | `7616EB882DAF57A11477AAF559A252FB1199D873`<br>Tagir Valeev<br>`lany@ngs.ru`<br>created 2015-03-12 |
 | `com.google.code.gson:gson:2.11.0` | transitive | PGP signed | 1 signed / 0 checksum | `C7BE5BCC9FEC15518CFDA882B0F3710FA64900E7`<br>created 2016-06-10 |
 | `com.google.errorprone:error_prone_annotations:2.27.0` | transitive | PGP signed | 1 signed / 0 checksum | `EE0CA873074092F806F59B65D364ABAA39A47320`<br>created 2022-01-28 |
-| `com.google.errorprone:error_prone_annotations:2.49.0` | transitive | PGP signed | 1 signed / 0 checksum | `EE0CA873074092F806F59B65D364ABAA39A47320`<br>created 2022-01-28 |
+| `com.google.errorprone:error_prone_annotations:2.52.0` | transitive | PGP signed | 1 signed / 0 checksum | `EE0CA873074092F806F59B65D364ABAA39A47320`<br>created 2022-01-28 |
 | `com.google.guava:failureaccess:1.0.3` | transitive | PGP signed | 1 signed / 0 checksum | `BDB5FA4FE719D787FB3D3197F6D4A1D411E9D1AE`<br>Christopher Povirk<br>`cpovirk@google.com`<br>created 2012-02-16 |
-| `com.google.guava:guava:33.6.0-jre` | direct | PGP signed | 1 signed / 0 checksum | `BDB5FA4FE719D787FB3D3197F6D4A1D411E9D1AE`<br>Christopher Povirk<br>`cpovirk@google.com`<br>created 2012-02-16 |
+| `com.google.guava:guava:33.8.0-jre` | direct | PGP signed | 1 signed / 0 checksum | `BDB5FA4FE719D787FB3D3197F6D4A1D411E9D1AE`<br>Christopher Povirk<br>`cpovirk@google.com`<br>created 2012-02-16 |
 | `com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava` | transitive | PGP signed | 1 signed / 0 checksum | `BDB5FA4FE719D787FB3D3197F6D4A1D411E9D1AE`<br>Christopher Povirk<br>`cpovirk@google.com`<br>created 2012-02-16 |
 | `com.google.j2objc:j2objc-annotations:3.1` | transitive | PGP signed | 1 signed / 0 checksum | `C3259D20DAEC4ACE6D57CC83340B090F727518D8`<br>Thomas Ball<br>`tball@google.com`<br>created 2025-08-13 |
 | `com.typesafe:config:1.4.8` | direct | PGP signed | 1 signed / 0 checksum | `DFD60A08EC2B0CECED24A01F36A22209606109DC`<br>Secure Bot<br>`lightbend-tools-secure@lightbend.com`<br>created 2025-07-10 |
@@ -118,6 +118,7 @@ Gradle also verifies parent POMs, imported BOMs and artifacts of other platforms
 | `org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.0` | transitive | PGP signed | 1 signed / 0 checksum | `E7DC75FC24FB3C8DFE8086AD3D5839A2262CBBFB`<br>created 2020-12-09 |
 | `org.jetbrains:annotations:13.0` | direct | PGP signed | 1 signed / 0 checksum | `2E3A1AFFE42B5F53AF19F780BCF4173966770193`<br>IntelliJ IDEA Sign Key<br>`intellij-idea-sign-key-noreply@jetbrains.com`<br>created 2013-12-10 |
 | `org.jspecify:jspecify:1.0.0` | transitive | PGP signed | 1 signed / 0 checksum | `41CD49B4EF5876F9E9F691DABAC30622339994C4`<br>Chris Povirk<br>`cpovirk@google.com`<br>created 2017-06-22 |
+| `org.jspecify:jspecify:1.0.1` | transitive | PGP signed | 1 signed / 0 checksum | `41CD49B4EF5876F9E9F691DABAC30622339994C4`<br>Chris Povirk<br>`cpovirk@google.com`<br>created 2017-06-22 |
 | `org.junit.jupiter:junit-jupiter-api:6.0.3` | transitive | PGP signed | 1 signed / 0 checksum | `FF6E2C001948C5F2F38B0CC385911F425EC61B51`<br>Marc Philipp<br>`marc@junit.org`<br>created 2018-04-08 |
 | `org.junit.jupiter:junit-jupiter-engine:6.0.3` | transitive | PGP signed | 1 signed / 0 checksum | `FF6E2C001948C5F2F38B0CC385911F425EC61B51`<br>Marc Philipp<br>`marc@junit.org`<br>created 2018-04-08 |
 | `org.junit.jupiter:junit-jupiter-params:6.0.3` | transitive | PGP signed | 1 signed / 0 checksum | `FF6E2C001948C5F2F38B0CC385911F425EC61B51`<br>Marc Philipp<br>`marc@junit.org`<br>created 2018-04-08 |
