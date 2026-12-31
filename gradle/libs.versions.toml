@@ -6,7 +6,7 @@
 assertj-core-lib = { strictly = '3.27.7' }
 bouncycastle-lib = { strictly = '1.84' }
 findbugs-jsr305-lib = { strictly = '3.0.2' }
-google-guava-lib = { strictly = '33.6.0-jre' }
+google-guava-lib = { strictly = '33.8.0-jre' }
 junit-jupiter-lib = { strictly = '6.0.3' }
 logback-lib = { strictly = '1.5.32' }
 lombok-lib = { strictly = '1.18.46' }
